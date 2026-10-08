@@ -205,7 +205,7 @@ document.addEventListener('DOMContentLoaded', () => {
             waText += `\n📍 *Zone :* Liège & déplacements`;
 
             const encodedText = encodeURIComponent(waText);
-            const whatsappUrl = `https://wa.me/32465202874?text=${encodedText}`;
+            const whatsappUrl = `https://wa.me/32497733204?text=${encodedText}`;
 
             window.open(whatsappUrl, '_blank');
         });
