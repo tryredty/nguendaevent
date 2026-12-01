@@ -1,0 +1,31 @@
+# Build and system directories
+node_modules
+.next
+.git
+.vercel
+/scratch/
+/supabase/
+
+# Loose root media (do not ignore public/images)
+/Gemini_Generated_Image_*.jpg
+/*.mp4
+/buffet.jpg
+/buffet2.jpg
+/chaise.jpg
+/chaise_napoleon_noir.jpg
+/chaise_napoleon_plexii_transparent.jpg
+/couvert_or.jpg
+/dessous_d'assiette_rotin.jpg
+/logo2.jpg
+/petite_assiette_classico.jpg
+/photo_galerie*.jpg
+/photo3.jpg
+/presentoir*.jpg
+/real*.jpg
+/real*.png
+/vers_a_pied_30cl.jpg
+/table_*.jpg
+/chiffre_one.jpg
+/mange_debout_plus_housse.jpg
+/bloom_bar.jpg
+/logo.png
